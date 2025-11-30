@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store - Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="top-bar">
+    <div class="logo-title">
+        <div class="logo-circle">B</div>
+        <div>
+            <h1>MVSR Online Book Store</h1>
+        </div>
+    </div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="register.html">Registration</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="cart.html">Cart <span id="navCartCount"></span></a>
+    </nav>
+</header>
+
+<main class="center-page">
+    <form class="form-card" id="loginForm">
+        <h2>Login</h2>
+
+        <label for="loginName">Username / Email</label>
+        <input type="text" id="loginName" name="loginName" required>
+
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" name="loginPassword" required>
+
+        <div class="form-actions">
+            <button type="reset" class="btn-secondary">Reset</button>
+            <button type="submit" class="btn-primary">Submit</button>
+        </div>
+
+        <p class="helper-text">
+            New user? <a href="register.html">Register here</a>.
+        </p>
+    </form>
+</main>
+
+<footer class="footer">
+    &copy; 2025 MVSR Online Book Store.
+</footer>
+</body>
+</html>

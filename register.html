@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store - Registration</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="top-bar">
+    <div class="logo-title">
+        <div class="logo-circle">B</div>
+        <div>
+            <h1>MVSR Online Book Store</h1>
+        </div>
+    </div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="active">Registration</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="cart.html">Cart <span id="navCartCount"></span></a>
+    </nav>
+</header>
+
+<main class="center-page">
+    <form class="form-card" id="registerForm" onsubmit="return validateRegistration(event);">
+        <h2>Registration Form</h2>
+
+        <label for="regName">Name</label>
+        <input type="text" id="regName" name="name" placeholder="Full Name">
+
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" name="password" placeholder="Min 6 characters">
+
+        <label for="regEmail">E-mail ID</label>
+        <input type="text" id="regEmail" name="email" placeholder="name@example.com">
+
+        <label for="regPhone">Phone Number</label>
+        <input type="text" id="regPhone" name="phone" placeholder="10-digit mobile number">
+
+        <fieldset class="inline-fieldset">
+            <legend>Sex</legend>
+            <label><input type="radio" name="sex" value="Male"> Male</label>
+            <label><input type="radio" name="sex" value="Female"> Female</label>
+            <label><input type="radio" name="sex" value="Other"> Other</label>
+        </fieldset>
+
+        <fieldset class="dob-fieldset">
+            <legend>Date of Birth</legend>
+            <select id="dobDay">
+                <option value="">Day</option>
+                <!-- 1–31 -->
+                <script>
+                    for(let i=1;i<=31;i++){document.write(`<option value="${i}">${i}</option>`);}
+                </script>
+            </select>
+            <select id="dobMonth">
+                <option value="">Month</option>
+                <option>Jan</option><option>Feb</option><option>Mar</option>
+                <option>Apr</option><option>May</option><option>Jun</option>
+                <option>Jul</option><option>Aug</option><option>Sep</option>
+                <option>Oct</option><option>Nov</option><option>Dec</option>
+            </select>
+            <select id="dobYear">
+                <option value="">Year</option>
+                <script>
+                    for(let y=1990;y<=2010;y++){document.write(`<option value="${y}">${y}</option>`);}
+                </script>
+            </select>
+        </fieldset>
+
+        <fieldset class="inline-fieldset">
+            <legend>Languages Known</legend>
+            <label><input type="checkbox" name="lang" value="English"> English</label>
+            <label><input type="checkbox" name="lang" value="Telugu"> Telugu</label>
+            <label><input type="checkbox" name="lang" value="Hindi"> Hindi</label>
+            <label><input type="checkbox" name="lang" value="Tamil"> Tamil</label>
+        </fieldset>
+
+        <label for="regAddress">Address</label>
+        <textarea id="regAddress" name="address" rows="3"></textarea>
+
+        <p id="regError" class="error-text"></p>
+
+        <div class="form-actions">
+            <button type="reset" class="btn-secondary">Reset</button>
+            <button type="submit" class="btn-primary">Submit</button>
+        </div>
+    </form>
+</main>
+
+<footer class="footer">
+    &copy; 2025 MVSR Online Book Store.
+</footer>
+</body>
+</html>

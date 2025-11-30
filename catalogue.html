@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store - Catalogue</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="renderCatalogue();">
+<header class="top-bar">
+    <div class="logo-title">
+        <div class="logo-circle">B</div>
+        <div>
+            <h1>MVSR Online Book Store</h1>
+        </div>
+    </div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Registration</a>
+        <a href="catalogue.html" class="active">Catalogue</a>
+        <a href="cart.html">Cart <span id="navCartCount"></span></a>
+    </nav>
+</header>
+
+<main class="layout">
+    <aside class="sidebar">
+        <h2>Departments</h2>
+        <ul>
+            <li><button class="link-btn" onclick="filterByCategory('All')">All</button></li>
+            <li><button class="link-btn" onclick="filterByCategory('CSE')">CSE</button></li>
+            <li><button class="link-btn" onclick="filterByCategory('ECE')">ECE</button></li>
+            <li><button class="link-btn" onclick="filterByCategory('EEE')">EEE</button></li>
+            <li><button class="link-btn" onclick="filterByCategory('CIVIL')">CIVIL</button></li>
+        </ul>
+    </aside>
+
+    <section class="content">
+        <h2>Book Catalogue</h2>
+        <table class="catalogue-table" id="catalogueTable">
+            <thead>
+            <tr>
+                <th>Cover</th>
+                <th>Book</th>
+                <th>Author</th>
+                <th>Publisher</th>
+                <th>Price ($)</th>
+                <th>Add</th>
+            </tr>
+            </thead>
+            <tbody>
+            <!-- Filled by JS -->
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<footer class="footer">
+    &copy; 2025 MVSR Online Book Store.
+</footer>
+</body>
+</html>

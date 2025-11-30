@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store - Cart</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="renderCart();">
+<header class="top-bar">
+    <div class="logo-title">
+        <div class="logo-circle">B</div>
+        <div>
+            <h1>MVSR Online Book Store</h1>
+        </div>
+    </div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Registration</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="cart.html" class="active">Cart <span id="navCartCount"></span></a>
+    </nav>
+</header>
+
+<main class="center-page">
+    <section class="cart-card">
+        <h2>Your Cart</h2>
+        <table class="catalogue-table" id="cartTable">
+            <thead>
+            <tr>
+                <th>Book name</th>
+                <th>Price ($)</th>
+                <th>Quantity</th>
+                <th>Amount ($)</th>
+                <th>Remove</th>
+            </tr>
+            </thead>
+            <tbody>
+            <!-- Filled by JS -->
+            </tbody>
+        </table>
+        <div class="cart-total">
+            Total amount - $<span id="cartTotal">0.00</span>
+        </div>
+        <button class="btn-secondary" onclick="clearCart();">Clear Cart</button>
+    </section>
+</main>
+
+<footer class="footer">
+    &copy; 2025 MVSR Online Book Store.
+</footer>
+</body>
+</html>
